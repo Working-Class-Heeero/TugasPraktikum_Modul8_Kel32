@@ -3,6 +3,8 @@ import tkinter as tk
 import tkinter.font as tkfont
 from tkinter import messagebox, ttk
 
+#Kelompok 32 Shift 5
+
 # Variabel
 
 PERTUMBUHAN_TAHUNAN = 0.05
